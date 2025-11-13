@@ -46,7 +46,7 @@ Mendukung fitur:
 
 ### 1️⃣ Persiapan Proyek
 Salin folder ke direktori server kamu:
-C:\laragon\www\api-php-native-johsua
+D:\laragon\www\api-php-native-johsua
 
 sql
 Copy code
@@ -72,7 +72,7 @@ INSERT INTO users (name,email,password_hash,role)
 VALUES (
   'Johsua',
   'johsua@example.com',
-  '$2y$10$0x4xyDY15.tpS8X',
+  '$2y$10$lZRMgmjGGdi3xh7YleHY',
   'admin'
 );
 (Ganti $2y$10$0x4xyDY15.tpS8X dengan hasil password_hash('johsua', PASSWORD_DEFAULT).)
@@ -189,7 +189,7 @@ Nama	Keterangan
 Nama:	Johsua Rumengan Ada
 NIM:	223611044
 Kelas:	D5
-Dosen Pengampu:	Samuel Yakobus Padang 
+Dosen Pengampu:	ir.Semuel Yacobus Padang, S.Kom., M.Kom
 
 📚 Lisensi
 Proyek ini digunakan untuk keperluan pembelajaran Pemrograman Jaringan.
